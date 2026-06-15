@@ -1,54 +1,93 @@
-body {
-  font-family: Arial, sans-serif;
+* {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
   color: #333;
 }
 
 header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
   background-color: #000;
-  padding: 15px;
+}
+
+.logo {
+  color: white;
+  font-size: 2em;
+  font-weight: bold;
+  letter-spacing: 5px;
 }
 
 nav a {
   color: white;
-  margin-right: 20px;
+  margin-left: 25px;
   text-decoration: none;
+  font-size: 1em;
 }
 
 nav a:hover {
-  color: #f0f0f0;
+  color: #f0c040;
 }
 
-main {
-  padding: 40px;
-}
-
-h1 {
-  font-size: 2em;
-}
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.product {
-  border: 1px solid #ddd;
-  padding: 15px;
+.hero {
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  color: white;
 }
 
-.product img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
+.hero-text h1 {
+  font-size: 4em;
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+}
+
+.hero-text p {
+  font-size: 1.3em;
+  margin-bottom: 40px;
+  color: #ccc;
+}
+
+.btn {
+  background-color: #f0c040;
+  color: #000;
+  padding: 15px 40px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  border-radius: 30px;
+}
+
+.btn:hover {
+  background-color: white;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 40px;
+  background-color: #f9f9f9;
+}
+
+.feature {
+  font-size: 1.2em;
+  font-weight: bold;
+  text-align: center;
 }
 
 footer {
   background-color: #000;
   color: white;
   text-align: center;
-  padding: 15px;
+  padding: 20px;
 }

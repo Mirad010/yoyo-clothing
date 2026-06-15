@@ -20,3 +20,20 @@
 - Customers can see all products with prices
 - Customers can easily contact Ali to place an order
 - Site looks good on both desktop and mobile
+
+## Layout Sketch
+
+**Home page:**
+- Top: navigation bar with logo YOYO and links (Home, Shop, Contact)
+- Middle: big hero image with text "Fresh Summer Styles"
+- Bottom: 3 featured product cards side by side
+
+**Shop page:**
+- Top: same navigation bar
+- Middle: grid of product cards (3 per row) with photo, name, price
+- Bottom: footer
+
+**Contact page:**
+- Top: same navigation bar
+- Middle: simple contact form with name, email, message fields
+- Bottom: footer

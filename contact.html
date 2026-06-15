@@ -5,7 +5,9 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
   <header>
+    <div class="logo">YOYO</div>
     <nav>
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
@@ -13,15 +15,36 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Contact Us</h1>
-    <p>To place an order or ask a question, reach out to us:</p>
-    <p>Email: yoyo@clothing.com</p>
-    <p>Instagram: @yoyoclothing</p>
-  </main>
+  <section class="contact-hero">
+    <h1>Get In Touch</h1>
+    <p>Order your favourite summer pieces or ask us anything</p>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-info">
+      <h2>Reach Us</h2>
+      <p>📧 yoyo@clothing.com</p>
+      <p>📱 Instagram: @yoyoclothing</p>
+      <p>⏰ Mon–Sat: 9AM – 8PM</p>
+    </div>
+
+    <form class="contact-form" action="https://oim.zhili.dev/echo/view" method="POST">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="your@email.com" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Tell us what you want to order..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
 
   <footer>
     <p>© 2026 YOYO Clothing</p>
   </footer>
+
 </body>
 </html>

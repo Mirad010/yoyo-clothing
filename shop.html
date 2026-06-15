@@ -19,7 +19,7 @@
     <h1 class="shop-title">Summer Collection 2026</h1>
     <div class="products">
 
-      <div class="product">
+      <div class="product" onclick="openModal('White T-Shirt', '$25', 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop', 'A clean white t-shirt perfect for hot summer days. Made from 100% cotton.')">
         <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop" alt="White T-Shirt">
         <div class="product-info">
           <h2>White T-Shirt</h2>
@@ -27,7 +27,7 @@
         </div>
       </div>
 
-      <div class="product">
+      <div class="product" onclick="openModal('Summer Shorts', '$35', 'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=600&h=600&fit=crop', 'Comfortable summer shorts. Great for beach or casual outings.')">
         <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=400&h=400&fit=crop" alt="Summer Shorts">
         <div class="product-info">
           <h2>Summer Shorts</h2>
@@ -35,7 +35,7 @@
         </div>
       </div>
 
-      <div class="product">
+      <div class="product" onclick="openModal('Yellow Outfit', '$45', 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=600&fit=crop', 'Bold yellow outfit that stands out. Perfect for summer events.')">
         <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&fit=crop" alt="Yellow Outfit">
         <div class="product-info">
           <h2>Yellow Outfit</h2>
@@ -43,7 +43,7 @@
         </div>
       </div>
 
-      <div class="product">
+      <div class="product" onclick="openModal('Casual Shirt', '$30', 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=600&fit=crop', 'A relaxed casual shirt for everyday wear.')">
         <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop" alt="Casual Shirt">
         <div class="product-info">
           <h2>Casual Shirt</h2>
@@ -51,7 +51,7 @@
         </div>
       </div>
 
-      <div class="product">
+      <div class="product" onclick="openModal('Summer Dress', '$55', 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&h=600&fit=crop', 'Elegant summer dress for any occasion.')">
         <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=400&fit=crop" alt="Summer Dress">
         <div class="product-info">
           <h2>Summer Dress</h2>
@@ -59,7 +59,7 @@
         </div>
       </div>
 
-      <div class="product">
+      <div class="product" onclick="openModal('Beach Wear', '$40', 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&h=600&fit=crop', 'Stylish beach wear for your summer vacation.')">
         <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&h=400&fit=crop" alt="Beach Wear">
         <div class="product-info">
           <h2>Beach Wear</h2>
@@ -70,9 +70,37 @@
     </div>
   </main>
 
+  <!-- Modal -->
+  <div id="modal" class="modal" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="close-btn" onclick="closeModal()">✕</button>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-info">
+        <h2 id="modal-name"></h2>
+        <p id="modal-desc"></p>
+        <p id="modal-price" class="price"></p>
+        <a href="contact.html" class="btn">Order Now</a>
+      </div>
+    </div>
+  </div>
+
   <footer>
     <p>© 2026 YOYO Clothing</p>
   </footer>
+
+  <script>
+    function openModal(name, price, img, desc) {
+      document.getElementById('modal-name').textContent = name;
+      document.getElementById('modal-price').textContent = price;
+      document.getElementById('modal-img').src = img;
+      document.getElementById('modal-desc').textContent = desc;
+      document.getElementById('modal').style.display = 'flex';
+    }
+
+    function closeModal() {
+      document.getElementById('modal').style.display = 'none';
+    }
+  </script>
 
 </body>
 </html>

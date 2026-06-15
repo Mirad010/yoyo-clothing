@@ -222,3 +222,70 @@ footer {
   background-color: #f0c040;
   color: #000;
 }
+.product {
+  cursor: pointer;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 15px;
+  display: flex;
+  max-width: 700px;
+  width: 90%;
+  overflow: hidden;
+  position: relative;
+}
+
+.modal-content img {
+  width: 50%;
+  object-fit: cover;
+}
+
+.modal-info {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+.modal-info h2 {
+  font-size: 1.8em;
+}
+
+.modal-info p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #000;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: #f0c040;
+  color: #000;
+}
